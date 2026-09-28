@@ -13,7 +13,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MapLibre",
-            url: "https://github.com/ClayWarren/maplibre-native/releases/download/ios-v6.31.0-globe.5/MapLibre.dynamic.xcframework.zip",
-            checksum: "b37380139430a52cfced22fec899caa80b772c95fcb52fa19e5f07688799cd37")
+            url: "https://github.com/ClayWarren/maplibre-native/releases/download/ios-v6.31.0-stars.1/MapLibre.dynamic.xcframework.zip",
+            checksum: "91ad5be6f6fecc160bf5dfbecb2ef4acde75a8f19ccd7da124f1cf3247ccd8c2")
     ]
 )
